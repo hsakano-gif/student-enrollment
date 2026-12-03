@@ -1,12 +1,12 @@
 public class Student {
-    String firstN;
-    String lastN;
-    int gradYear;
-    Course subOne;
-    Course subTwo;
-    Course subThree;
-    Course subFour;
-    Course subFive;
+    private String firstN;
+    private String lastN;
+    private int gradYear;
+    private Course subOne;
+    private Course subTwo;
+    private Course subThree;
+    private Course subFour;
+    private Course subFive;
 
     public Student(String firstN, String lastN, int gradYear, Course subOne, 
         Course subTwo, Course subThree, Course subFour, Course subFive){
@@ -31,13 +31,13 @@ public class Student {
     }
 
     public String toString(){
-        return firstN + " " + lastN + "(" + gradYear + ")";
+        return firstN + " " + lastN + "(" + gradYear + ")" + "\n" + "1. " + subOne + "\n" + "2. " + subTwo + "\n" + "3. " + subThree + "\n" + "4. " + subFour + "\n" + "5. " + subFive;
     }
 
     public static boolean takesSubject(Student one, String coursethis){
         boolean studentsSubjectChecker;
-        if(one.subOne.subject.equals(coursethis)||one.subTwo.subject.equals(coursethis)||one.subThree.subject.equals(coursethis)
-            ||one.subFour.subject.equals(coursethis)||one.subFive.subject.equals(coursethis)){
+        if(one.subOne.getSubject().equals(coursethis)||one.subTwo.getSubject().equals(coursethis)||one.subThree.getSubject().equals(coursethis)
+            ||one.subFour.getSubject().equals(coursethis)||one.subFive.getSubject().equals(coursethis)){
             studentsSubjectChecker = true;
         } else{
             studentsSubjectChecker = false;
